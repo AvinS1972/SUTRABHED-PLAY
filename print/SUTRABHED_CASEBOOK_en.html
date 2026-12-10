@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-I+/ChHupO6Janm+mKsJB+LjEyS5zdt29R3FZ3t3Oc9Q='; img-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Investigation casebook — The Lost Royal Seal</title>
+<style>body{font-family:"Segoe UI","Nirmala UI","Noto Sans Devanagari",Mangal,sans-serif;color:#222;margin:2rem auto;max-width:52rem;line-height:1.55;padding:0 1rem}
+h1,h2,h3{font-family:"Palatino Linotype",Georgia,"Nirmala UI",serif;color:#24305e}h2{border-bottom:2px solid #d8c49c;padding-bottom:.2rem;margin-top:2rem}
+table{border-collapse:collapse;margin:.4rem 0 .8rem}th,td{border:1px solid #bbb;padding:.25rem .7rem;text-align:left}th{background:#eef}
+.flavour{font-style:italic;color:#555}.q{background:#fff6e0;border-left:4px solid #c9671c;padding:.4rem .8rem}.note{color:#555;font-size:.9rem}
+.chapter{break-before:page}.nb td{min-width:6rem;height:1.6rem}.ans{background:#eef8ee;border-left:4px solid #1f6b3a;padding:.4rem .8rem}
+.rec{break-inside:avoid;page-break-inside:avoid}h2,h3{break-after:avoid;page-break-after:avoid}</style>
+</head>
+<body>
+<h1>SUTRABHED — The Lost Royal Seal</h1>
+<p class="note">Chandragiri and all its people are fictional. No historical claim is made.</p>
+<p class="note">This casebook includes all records for each chapter but no solutions. Solve the chapters in order and carry forward established facts.</p>
+<h2>Prologue</h2>
+<p>Dawn is only hours away. Chandragiri palace is ready for the Festival of Lamps. Oil lamps line the corridors and garlands hang over the gates.</p>
+<p>At first light, Queen Rudrani must seal the Grain Decree. The royal granaries will then open to the villages in the valley, where wells have been dry since spring.</p>
+<p>But tonight, a treasury clerk opened the velvet box that holds the Royal Seal. It was empty.</p>
+<p>Dadi Sarojini, who has kept the palace records for forty years, calls you to her. She hands you a lamp and a notebook. “Truth leaves clues,” she says. “Find them, then see how they fit together.”</p>
+<p>Five chapters, one missing seal. Your investigation begins now.</p>
+<section class="chapter"><h2>Chapter 1 · Reading the records: The Night Gate</h2>
+<p>Dadi Sarojini lifts her lamp towards the outer wall. “Start by finding the gate through which the Seal left the palace.”</p>
+<p>Someone took the Royal Seal out during the night. There are only three ways out of the palace through its gates. A guard checks the pass token before allowing anyone to leave.</p>
+<p>Find the gate, the guard who let the bearer through and the token the bearer showed.</p>
+<p class="q"><strong>Find out:</strong> Which gate, which guard, and which token?</p>
+<div class="rec">
+<h3>Guardroom door — Repair notice</h3>
+<p class="flavour">The notice on the door says that the North Gate was bricked up for festival repairs. Only the East and West Gates were open that night.</p>
+<table><caption>Possible combinations</caption><tr><th>Gate</th></tr>
+<tr><td>East Gate</td></tr>
+<tr><td>West Gate</td></tr>
+</table><ul><li>Gate: only East Gate or West Gate is permitted.</li></ul>
+</div>
+<div class="rec">
+<h3>Guard captain’s desk — Gate duty roster</h3>
+<p class="flavour">The guard captain’s roster lists the only possible guard–gate assignments for that night.</p>
+<table><caption>Possible combinations</caption><tr><th>Gate</th><th>Guard on duty</th></tr>
+<tr><td>East Gate</td><td>Dev</td></tr>
+<tr><td>West Gate</td><td>Arjun</td></tr>
+<tr><td>North Gate</td><td>Arjun</td></tr>
+<tr><td>North Gate</td><td>Veer</td></tr>
+</table><ul><li>If Gate is East Gate, Guard on duty can only be Dev.</li><li>If Gate is West Gate, Guard on duty can only be Arjun.</li><li>If Gate is North Gate, Guard on duty can only be Arjun or Veer.</li></ul>
+</div>
+<div class="rec">
+<h3>Token chest — Token register</h3>
+<p class="flavour">Each guard may accept only certain pass tokens. The ledger lists every permitted guard–token pair.</p>
+<table><caption>Possible combinations</caption><tr><th>Guard on duty</th><th>Pass token</th></tr>
+<tr><td>Arjun</td><td>Sun</td></tr>
+<tr><td>Veer</td><td>Lotus</td></tr>
+<tr><td>Dev</td><td>Sun</td></tr>
+<tr><td>Dev</td><td>Moon</td></tr>
+</table><ul><li>If Guard on duty is Arjun, Pass token can only be Sun.</li><li>If Guard on duty is Veer, Pass token can only be Lotus.</li><li>If Guard on duty is Dev, Pass token can only be Sun or Moon.</li></ul>
+</div>
+<div class="rec">
+<h3>Lamp-lighter — Lamp-lighter&#x27;s note</h3>
+<p class="flavour">On his rounds the lamp-lighter noted which tokens were shown at each gate. The bearer&#x27;s token and gate are one of the pairs in his note.</p>
+<table><caption>Possible combinations</caption><tr><th>Pass token</th><th>Gate</th></tr>
+<tr><td>Sun</td><td>West Gate</td></tr>
+<tr><td>Moon</td><td>West Gate</td></tr>
+<tr><td>Moon</td><td>North Gate</td></tr>
+<tr><td>Lotus</td><td>East Gate</td></tr>
+<tr><td>Lotus</td><td>North Gate</td></tr>
+</table><ul><li>If Pass token is Sun, Gate can only be West Gate.</li><li>If Pass token is Moon, Gate can only be West Gate or North Gate.</li><li>If Pass token is Lotus, Gate can only be East Gate or North Gate.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Gate</th><td>East Gate</td><td>West Gate</td><td>North Gate</td></tr>
+<tr><th>Guard on duty</th><td>Arjun</td><td>Veer</td><td>Dev</td></tr>
+<tr><th>Pass token</th><td>Sun</td><td>Moon</td><td>Lotus</td></tr>
+</table></div>
+</section>
+<section class="chapter"><h2>Chapter 2 · Testing an assumption: The Treasury Ledger</h2>
+<p>A genuine Sun token means that someone in the palace signed one out. You climb the stairs to the treasury, where the night’s ledgers lie open.</p>
+<p>The treasury issues Sun tokens to palace couriers. Kaveri, Meera and Somu were on duty that night.</p>
+<p>Which courier carried the token through the West Gate? The palace bell rang three times that night: at which bell – the first, second or third – did they leave?</p>
+<p class="q"><strong>Find out:</strong> Which courier left, and at which bell?</p>
+<p class="note">Keep the earlier established facts for these questions: Gate, Guard on duty, Pass token.</p>
+<p class="note">This chapter also uses the records of earlier chapters: Repair notice, Gate duty roster, Token register, Lamp-lighter&#x27;s note.</p>
+<div class="rec">
+<h3>Treasury — Treasury token ledger</h3>
+<p class="flavour">The ledger lists which kinds of token each courier signed out this week. The bearer&#x27;s token and courier form one of these pairs.</p>
+<table><caption>Possible combinations</caption><tr><th>Pass token</th><th>Courier</th></tr>
+<tr><td>Sun</td><td>Kaveri</td></tr>
+<tr><td>Sun</td><td>Meera</td></tr>
+<tr><td>Moon</td><td>Somu</td></tr>
+<tr><td>Moon</td><td>Kaveri</td></tr>
+<tr><td>Lotus</td><td>Somu</td></tr>
+<tr><td>Lotus</td><td>Meera</td></tr>
+</table><ul><li>If Pass token is Sun, Courier can only be Kaveri or Meera.</li><li>If Pass token is Moon, Courier can only be Kaveri or Somu.</li><li>If Pass token is Lotus, Courier can only be Meera or Somu.</li></ul>
+</div>
+<div class="rec">
+<h3>Bell tower — Bell log</h3>
+<p class="flavour">The bell keeper’s log lists when each guard was on duty. The bearer passed the guard at one of the listed bell times.</p>
+<table><caption>Possible combinations</caption><tr><th>Guard on duty</th><th>Palace bell</th></tr>
+<tr><td>Arjun</td><td>Second bell</td></tr>
+<tr><td>Arjun</td><td>Third bell</td></tr>
+<tr><td>Veer</td><td>First bell</td></tr>
+<tr><td>Veer</td><td>Second bell</td></tr>
+<tr><td>Dev</td><td>First bell</td></tr>
+<tr><td>Dev</td><td>Third bell</td></tr>
+</table><ul><li>If Guard on duty is Arjun, Palace bell can only be Second bell or Third bell.</li><li>If Guard on duty is Veer, Palace bell can only be First bell or Second bell.</li><li>If Guard on duty is Dev, Palace bell can only be First bell or Third bell.</li></ul>
+</div>
+<div class="rec">
+<h3>Palace kitchen — Kitchen register</h3>
+<p class="flavour">The cook records the bell times when each courier was away from the kitchen. The bearer was away from the kitchen when they left.</p>
+<table><caption>Possible combinations</caption><tr><th>Courier</th><th>Palace bell</th></tr>
+<tr><td>Kaveri</td><td>First bell</td></tr>
+<tr><td>Kaveri</td><td>Second bell</td></tr>
+<tr><td>Meera</td><td>Second bell</td></tr>
+<tr><td>Meera</td><td>Third bell</td></tr>
+<tr><td>Somu</td><td>First bell</td></tr>
+<tr><td>Somu</td><td>Third bell</td></tr>
+</table><ul><li>If Courier is Kaveri, Palace bell can only be First bell or Second bell.</li><li>If Courier is Meera, Palace bell can only be Second bell or Third bell.</li><li>If Courier is Somu, Palace bell can only be First bell or Third bell.</li></ul>
+</div>
+<div class="rec">
+<h3>Stables — Stable boy&#x27;s account</h3>
+<p class="flavour">The stable boy remembers the bell times at which each courier took a horse. The bearer left on horseback at the same bell time.</p>
+<table><caption>Possible combinations</caption><tr><th>Courier</th><th>Palace bell</th></tr>
+<tr><td>Kaveri</td><td>First bell</td></tr>
+<tr><td>Kaveri</td><td>Third bell</td></tr>
+<tr><td>Meera</td><td>Second bell</td></tr>
+<tr><td>Somu</td><td>Third bell</td></tr>
+</table><ul><li>If Courier is Kaveri, Palace bell can only be First bell or Third bell.</li><li>If Courier is Meera, Palace bell can only be Second bell.</li><li>If Courier is Somu, Palace bell can only be Third bell.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Courier</th><td>Kaveri</td><td>Meera</td><td>Somu</td></tr>
+<tr><th>Palace bell</th><td>First bell</td><td>Second bell</td><td>Third bell</td></tr>
+</table></div>
+</section>
+<section class="chapter"><h2>Chapter 3 · Two archives: The River and the Loom</h2>
+<p>The hill road leads down to the river. Lanterns sway above the water, and the ghats are still busy.</p>
+<p>The boatmen and the weavers keep separate records: the boatmen list boats and landings, and the weavers list cloth and dyers.</p>
+<p>Neither set of records alone can establish where the courier’s bundle went. A few other records connect them.</p>
+<p class="q"><strong>Find out:</strong> Which boat did the courier take, and at which ghat did it land?</p>
+<p class="note">Keep the earlier established facts for these questions: Gate, Guard on duty, Pass token, Courier, Palace bell.</p>
+<p class="note">This chapter also uses the records of earlier chapters: Repair notice, Gate duty roster, Token register, Lamp-lighter&#x27;s note, Treasury token ledger, Bell log, Kitchen register, Stable boy&#x27;s account.</p>
+<div class="rec">
+<h3>Ferry office — Ferry office tally</h3>
+<p class="flavour">The clerk&#x27;s tally lists the boats each courier was allowed to hire.</p>
+<table><caption>Possible combinations</caption><tr><th>Courier</th><th>Boat</th></tr>
+<tr><td>Kaveri</td><td>Hamsa</td></tr>
+<tr><td>Kaveri</td><td>Makara</td></tr>
+<tr><td>Meera</td><td>Garuda</td></tr>
+<tr><td>Meera</td><td>Makara</td></tr>
+<tr><td>Somu</td><td>Hamsa</td></tr>
+</table><ul><li>If Courier is Kaveri, Boat can only be Hamsa or Makara.</li><li>If Courier is Meera, Boat can only be Makara or Garuda.</li><li>If Courier is Somu, Boat can only be Hamsa.</li></ul>
+</div>
+<div class="rec">
+<h3>Boatmen&#x27;s archive — Route board</h3>
+<p class="flavour">Each boat runs a single route. The board lists where each boat lands.</p>
+<table><caption>Possible combinations</caption><tr><th>Boat</th><th>Landing ghat</th></tr>
+<tr><td>Garuda</td><td>Temple Ghat</td></tr>
+<tr><td>Hamsa</td><td>Spice Ghat</td></tr>
+<tr><td>Makara</td><td>Old Ghat</td></tr>
+</table><ul><li>If Boat is Hamsa, Landing ghat can only be Spice Ghat.</li><li>If Boat is Makara, Landing ghat can only be Old Ghat.</li><li>If Boat is Garuda, Landing ghat can only be Temple Ghat.</li></ul>
+</div>
+<div class="rec">
+<h3>Weavers&#x27; guild archive — Guild register</h3>
+<p class="flavour">The register lists which cloth each dyer ordered for the festival. The courier&#x27;s bale went to a dyer who had ordered its cloth.</p>
+<table><caption>Possible combinations</caption><tr><th>Cloth bale</th><th>Dyer</th></tr>
+<tr><td>Crimson</td><td>Ibrahim</td></tr>
+<tr><td>Indigo</td><td>Lalita</td></tr>
+<tr><td>Saffron</td><td>Gopal</td></tr>
+<tr><td>Saffron</td><td>Ibrahim</td></tr>
+<tr><td>Saffron</td><td>Lalita</td></tr>
+</table><ul><li>If Cloth bale is Indigo, Dyer can only be Lalita.</li><li>If Cloth bale is Saffron, Dyer can only be Lalita, Ibrahim or Gopal.</li><li>If Cloth bale is Crimson, Dyer can only be Ibrahim.</li></ul>
+</div>
+<div class="rec">
+<h3>Customs post — Cargo manifest</h3>
+<p class="flavour">The manifest lists the cloth bales aboard each boat. The courier&#x27;s bundle travelled inside one of them.</p>
+<table><caption>Possible combinations</caption><tr><th>Boat</th><th>Cloth bale</th></tr>
+<tr><td>Garuda</td><td>Indigo</td></tr>
+<tr><td>Garuda</td><td>Saffron</td></tr>
+<tr><td>Hamsa</td><td>Saffron</td></tr>
+<tr><td>Makara</td><td>Crimson</td></tr>
+<tr><td>Makara</td><td>Indigo</td></tr>
+</table><ul><li>If Boat is Hamsa, Cloth bale can only be Saffron.</li><li>If Boat is Makara, Cloth bale can only be Indigo or Crimson.</li><li>If Boat is Garuda, Cloth bale can only be Indigo or Saffron.</li></ul>
+</div>
+<div class="rec">
+<h3>Ghat steps — Receiving slips</h3>
+<p class="flavour">Torn slips on the steps show which dyers collected cargo at each ghat.</p>
+<table><caption>Possible combinations</caption><tr><th>Landing ghat</th><th>Dyer</th></tr>
+<tr><td>Old Ghat</td><td>Gopal</td></tr>
+<tr><td>Spice Ghat</td><td>Ibrahim</td></tr>
+<tr><td>Temple Ghat</td><td>Ibrahim</td></tr>
+<tr><td>Temple Ghat</td><td>Lalita</td></tr>
+</table><ul><li>If Landing ghat is Old Ghat, Dyer can only be Gopal.</li><li>If Landing ghat is Temple Ghat, Dyer can only be Lalita or Ibrahim.</li><li>If Landing ghat is Spice Ghat, Dyer can only be Ibrahim.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Boat</th><td>Hamsa</td><td>Makara</td><td>Garuda</td></tr>
+<tr><th>Landing ghat</th><td>Old Ghat</td><td>Temple Ghat</td><td>Spice Ghat</td></tr>
+<tr><th>Cloth bale</th><td>Indigo</td><td>Saffron</td><td>Crimson</td></tr>
+<tr><th>Dyer</th><td>Lalita</td><td>Ibrahim</td><td>Gopal</td></tr>
+</table></div>
+</section>
+<section class="chapter"><h2>Chapter 4 · Rules that change: The Changing Watch</h2>
+<p>The clues lead from Temple Ghat to the dyers’ lanes. Here, the porters’ guild has rules for delivering cargo.</p>
+<p>Porters carry bales from the ghats to dyers’ homes. The delivery rule differs between the evening watch and the midnight watch.</p>
+<p>We still need to determine the watch in which the Garuda’s cargo was carried.</p>
+<p class="q"><strong>Find out:</strong> In which watch was the cargo carried, and which dyer received it?</p>
+<p class="note">Keep the earlier established facts for these questions: Gate, Guard on duty, Pass token, Courier, Palace bell, Boat, Landing ghat.</p>
+<p class="note">This chapter also uses the records of earlier chapters: Repair notice, Gate duty roster, Token register, Lamp-lighter&#x27;s note, Treasury token ledger, Bell log, Kitchen register, Stable boy&#x27;s account, Ferry office tally, Route board, Guild register, Cargo manifest, Receiving slips.</p>
+<div class="rec">
+<h3>Dye-house — Lamp log</h3>
+<p class="flavour">The dye-house lamp log lists the bales handled during each watch. The courier&#x27;s bale was handled in the watch it was carried.</p>
+<table><caption>Possible combinations</caption><tr><th>River watch</th><th>Cloth bale</th></tr>
+<tr><td>Evening watch</td><td>Indigo</td></tr>
+<tr><td>Evening watch</td><td>Saffron</td></tr>
+<tr><td>Midnight watch</td><td>Crimson</td></tr>
+<tr><td>Midnight watch</td><td>Indigo</td></tr>
+</table><ul><li>If River watch is Evening watch, Cloth bale can only be Indigo or Saffron.</li><li>If River watch is Midnight watch, Cloth bale can only be Indigo or Crimson.</li></ul>
+</div>
+<div class="rec">
+<h3>Porters&#x27; guild hall — Delivery rule</h3>
+<p class="flavour">The rule board has two halves: one for the evening watch, one for the midnight watch. Each half says which dyer receives cargo from each ghat.</p>
+<table><caption>Possible combinations</caption><tr><th>River watch</th><th>Landing ghat</th><th>Dyer</th></tr>
+<tr><td>Evening watch</td><td>Old Ghat</td><td>Gopal</td></tr>
+<tr><td>Evening watch</td><td>Spice Ghat</td><td>Ibrahim</td></tr>
+<tr><td>Evening watch</td><td>Temple Ghat</td><td>Lalita</td></tr>
+<tr><td>Midnight watch</td><td>Old Ghat</td><td>Lalita</td></tr>
+<tr><td>Midnight watch</td><td>Spice Ghat</td><td>Gopal</td></tr>
+<tr><td>Midnight watch</td><td>Temple Ghat</td><td>Ibrahim</td></tr>
+</table><ul><li>For River watch = Evening watch, these rows apply:</li><li>If Landing ghat is Old Ghat, Dyer can only be Gopal.</li><li>If Landing ghat is Temple Ghat, Dyer can only be Lalita.</li><li>If Landing ghat is Spice Ghat, Dyer can only be Ibrahim.</li><li>For River watch = Midnight watch, these rows apply:</li><li>If Landing ghat is Old Ghat, Dyer can only be Lalita.</li><li>If Landing ghat is Temple Ghat, Dyer can only be Ibrahim.</li><li>If Landing ghat is Spice Ghat, Dyer can only be Gopal.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Cloth bale</th><td>Indigo</td><td>Saffron</td><td>Crimson</td></tr>
+<tr><th>Dyer</th><td>Lalita</td><td>Ibrahim</td><td>Gopal</td></tr>
+<tr><th>River watch</th><td>Evening watch</td><td>Midnight watch</td></tr>
+</table></div>
+</section>
+<section class="chapter"><h2>Chapter 5 · The whole record: The Royal Seal</h2>
+<p>The palace storehouses are quiet in the dark. Somewhere among the places Lalita could reach, the Royal Seal lies wrapped in cloth.</p>
+<p>Dawn is near. Three hiding places are possible: the dye vat, the temple lamp niche or the royal granary.</p>
+<p>Collect the last records and complete the investigation. Every required answer must fit all the relevant evidence.</p>
+<p class="q"><strong>Find out:</strong> Complete the case record: in which bale, and where, is the Seal hidden?</p>
+<p class="note">Keep the earlier established facts for these questions: Gate, Guard on duty, Pass token, Courier, Palace bell, Boat, Landing ghat, Dyer, River watch.</p>
+<p class="note">This chapter also uses the records of earlier chapters: Repair notice, Gate duty roster, Token register, Lamp-lighter&#x27;s note, Treasury token ledger, Bell log, Kitchen register, Stable boy&#x27;s account, Ferry office tally, Route board, Guild register, Cargo manifest, Receiving slips, Lamp log, Delivery rule.</p>
+<div class="rec">
+<h3>Lalita&#x27;s apprentice — Apprentice&#x27;s statement</h3>
+<p class="flavour">The apprentice lists the places each dyer could reach that night.</p>
+<table><caption>Possible combinations</caption><tr><th>Dyer</th><th>Hiding place</th></tr>
+<tr><td>Gopal</td><td>Temple lamp-niche</td></tr>
+<tr><td>Ibrahim</td><td>Dye vat</td></tr>
+<tr><td>Lalita</td><td>Royal granary</td></tr>
+<tr><td>Lalita</td><td>Dye vat</td></tr>
+</table><ul><li>If Dyer is Lalita, Hiding place can only be Dye vat or Royal granary.</li><li>If Dyer is Ibrahim, Hiding place can only be Dye vat.</li><li>If Dyer is Gopal, Hiding place can only be Temple lamp-niche.</li></ul>
+</div>
+<div class="rec">
+<h3>Storekeeper — Chalk marks</h3>
+<p class="flavour">The storekeeper&#x27;s chalk marks show which bales fit each hiding place.</p>
+<table><caption>Possible combinations</caption><tr><th>Cloth bale</th><th>Hiding place</th></tr>
+<tr><td>Crimson</td><td>Temple lamp-niche</td></tr>
+<tr><td>Indigo</td><td>Royal granary</td></tr>
+<tr><td>Indigo</td><td>Dye vat</td></tr>
+<tr><td>Saffron</td><td>Temple lamp-niche</td></tr>
+</table><ul><li>If Cloth bale is Indigo, Hiding place can only be Dye vat or Royal granary.</li><li>If Cloth bale is Saffron, Hiding place can only be Temple lamp-niche.</li><li>If Cloth bale is Crimson, Hiding place can only be Temple lamp-niche.</li></ul>
+</div>
+<div class="rec">
+<h3>Night-watchman — Rounds book</h3>
+<p class="flavour">The watchman&#x27;s book lists the places that were unlocked in each watch. The Seal was hidden in the same watch in which the cargo was carried.</p>
+<table><caption>Possible combinations</caption><tr><th>River watch</th><th>Hiding place</th></tr>
+<tr><td>Evening watch</td><td>Royal granary</td></tr>
+<tr><td>Evening watch</td><td>Temple lamp-niche</td></tr>
+<tr><td>Midnight watch</td><td>Royal granary</td></tr>
+<tr><td>Midnight watch</td><td>Dye vat</td></tr>
+</table><ul><li>If River watch is Evening watch, Hiding place can only be Temple lamp-niche or Royal granary.</li><li>If River watch is Midnight watch, Hiding place can only be Dye vat or Royal granary.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Cloth bale</th><td>Indigo</td><td>Saffron</td><td>Crimson</td></tr>
+<tr><th>Hiding place</th><td>Dye vat</td><td>Temple lamp-niche</td><td>Royal granary</td></tr>
+</table></div>
+</section>
+<h1 class="chapter">Bonus mysteries</h1>
+<h2>The Ring of Lamps</h2><p class="flavour">Five lake shrines, three colours of flame, and five boat-people who each remember only their own crossing.</p>
+<section class="chapter"><h2>Bonus mystery · A ring of records: The Ring of Lamps</h2>
+<p>On the last night of the Festival of Lamps, each of the five shrines around Chandra Lake burned a single coloured flame. The temple priest must record the pattern before dawn, but nobody wrote it down.</p>
+<p>Five boat-people each rowed between two neighbouring shrines. Each remembers only how the flames at the two ends of their own crossing could have matched.</p>
+<p class="q"><strong>Find out:</strong> Which flame burned at each of the five shrines?</p>
+<div class="rec">
+<h3>Boatman Hari — Hari&#x27;s crossing</h3>
+<p class="flavour">Hari rowed between the North shrine and the Ghat shrine all night. His list gives the only pairings of their flames that could have been seen.</p>
+<table><caption>Possible combinations</caption><tr><th>North shrine</th><th>Ghat shrine</th></tr>
+<tr><td>Saffron flame</td><td>White flame</td></tr>
+<tr><td>White flame</td><td>Green flame</td></tr>
+<tr><td>Green flame</td><td>Saffron flame</td></tr>
+</table><ul><li>If North shrine is Saffron flame, Ghat shrine can only be White flame.</li><li>If North shrine is White flame, Ghat shrine can only be Green flame.</li><li>If North shrine is Green flame, Ghat shrine can only be Saffron flame.</li></ul>
+</div>
+<div class="rec">
+<h3>Boatwoman Ganga — Ganga&#x27;s crossing</h3>
+<p class="flavour">Ganga plied between the Ghat shrine and the Banyan shrine all night. Her list gives the only pairings of their flames that could have been seen.</p>
+<table><caption>Possible combinations</caption><tr><th>Ghat shrine</th><th>Banyan shrine</th></tr>
+<tr><td>Saffron flame</td><td>Green flame</td></tr>
+<tr><td>White flame</td><td>Saffron flame</td></tr>
+<tr><td>Green flame</td><td>White flame</td></tr>
+</table><ul><li>If Ghat shrine is Saffron flame, Banyan shrine can only be Green flame.</li><li>If Ghat shrine is White flame, Banyan shrine can only be Saffron flame.</li><li>If Ghat shrine is Green flame, Banyan shrine can only be White flame.</li></ul>
+</div>
+<div class="rec">
+<h3>Boatman Nandu — Nandu&#x27;s crossing</h3>
+<p class="flavour">Nandu rowed between the Banyan shrine and the Fishers&#x27; shrine all night. His list gives the only pairings of their flames that could have been seen.</p>
+<table><caption>Possible combinations</caption><tr><th>Banyan shrine</th><th>Fishers&#x27; shrine</th></tr>
+<tr><td>Saffron flame</td><td>Saffron flame</td></tr>
+<tr><td>White flame</td><td>White flame</td></tr>
+<tr><td>Green flame</td><td>Green flame</td></tr>
+</table><ul><li>If Banyan shrine is Saffron flame, Fishers&#x27; shrine can only be Saffron flame.</li><li>If Banyan shrine is White flame, Fishers&#x27; shrine can only be White flame.</li><li>If Banyan shrine is Green flame, Fishers&#x27; shrine can only be Green flame.</li></ul>
+</div>
+<div class="rec">
+<h3>Boatwoman Chitra — Chitra&#x27;s crossing</h3>
+<p class="flavour">Chitra plied between the Fishers&#x27; shrine and the Hill shrine all night. Her list gives the only pairings of their flames that could have been seen.</p>
+<table><caption>Possible combinations</caption><tr><th>Fishers&#x27; shrine</th><th>Hill shrine</th></tr>
+<tr><td>Saffron flame</td><td>White flame</td></tr>
+<tr><td>White flame</td><td>Green flame</td></tr>
+<tr><td>Green flame</td><td>Saffron flame</td></tr>
+</table><ul><li>If Fishers&#x27; shrine is Saffron flame, Hill shrine can only be White flame.</li><li>If Fishers&#x27; shrine is White flame, Hill shrine can only be Green flame.</li><li>If Fishers&#x27; shrine is Green flame, Hill shrine can only be Saffron flame.</li></ul>
+</div>
+<div class="rec">
+<h3>Boatman Bholu — Bholu&#x27;s crossing</h3>
+<p class="flavour">Bholu closed the ring, rowing between the Hill shrine and the North shrine all night. His list gives the only pairings of their flames that could have been seen.</p>
+<table><caption>Possible combinations</caption><tr><th>Hill shrine</th><th>North shrine</th></tr>
+<tr><td>Saffron flame</td><td>Saffron flame</td></tr>
+<tr><td>White flame</td><td>Green flame</td></tr>
+<tr><td>Green flame</td><td>White flame</td></tr>
+</table><ul><li>If Hill shrine is Saffron flame, North shrine can only be Saffron flame.</li><li>If Hill shrine is White flame, North shrine can only be Green flame.</li><li>If Hill shrine is Green flame, North shrine can only be White flame.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>North shrine</th><td>Saffron flame</td><td>White flame</td><td>Green flame</td></tr>
+<tr><th>Ghat shrine</th><td>Saffron flame</td><td>White flame</td><td>Green flame</td></tr>
+<tr><th>Banyan shrine</th><td>Saffron flame</td><td>White flame</td><td>Green flame</td></tr>
+<tr><th>Fishers&#x27; shrine</th><td>Saffron flame</td><td>White flame</td><td>Green flame</td></tr>
+<tr><th>Hill shrine</th><td>Saffron flame</td><td>White flame</td><td>Green flame</td></tr>
+</table></div>
+</section>
+<h2>Two Ledgers</h2><p class="flavour">The Mint and the Customs House keep separate books. Only two slips of paper connect them.</p>
+<section class="chapter"><h2>Bonus mystery · Two archives: Two Ledgers</h2>
+<p>This week the Mint recorded three chests and the Customs House recorded three crates. The treasurer wants to know which metal each one held, but the two offices refuse to share their books.</p>
+<p>Each ledger on its own leaves every chest uncertain. Two slips – a porter&#x27;s receipt and a return slip – tie the books together.</p>
+<p class="q"><strong>Find out:</strong> Which metal was in each mint chest and each customs crate?</p>
+<div class="rec">
+<h3>Mint counting-room — Mint ledger, page one</h3>
+<p class="flavour">The mint-master&#x27;s page lists the only metal pairings possible for the first and second chests.</p>
+<table><caption>Possible combinations</caption><tr><th>Mint: first chest</th><th>Mint: second chest</th></tr>
+<tr><td>Gold</td><td>Silver</td></tr>
+<tr><td>Silver</td><td>Copper</td></tr>
+<tr><td>Copper</td><td>Gold</td></tr>
+</table><ul><li>If Mint: first chest is Gold, Mint: second chest can only be Silver.</li><li>If Mint: first chest is Silver, Mint: second chest can only be Copper.</li><li>If Mint: first chest is Copper, Mint: second chest can only be Gold.</li></ul>
+</div>
+<div class="rec">
+<h3>Mint strongroom — Mint ledger, page two</h3>
+<p class="flavour">The second page lists the only metal pairings possible for the second and third chests.</p>
+<table><caption>Possible combinations</caption><tr><th>Mint: second chest</th><th>Mint: third chest</th></tr>
+<tr><td>Gold</td><td>Copper</td></tr>
+<tr><td>Silver</td><td>Gold</td></tr>
+<tr><td>Copper</td><td>Silver</td></tr>
+</table><ul><li>If Mint: second chest is Gold, Mint: third chest can only be Copper.</li><li>If Mint: second chest is Silver, Mint: third chest can only be Gold.</li><li>If Mint: second chest is Copper, Mint: third chest can only be Silver.</li></ul>
+</div>
+<div class="rec">
+<h3>Customs desk — Customs ledger, page one</h3>
+<p class="flavour">The customs clerk lists the only metal pairings possible for the first and second crates.</p>
+<table><caption>Possible combinations</caption><tr><th>Customs: first crate</th><th>Customs: second crate</th></tr>
+<tr><td>Gold</td><td>Gold</td></tr>
+<tr><td>Silver</td><td>Copper</td></tr>
+<tr><td>Copper</td><td>Silver</td></tr>
+</table><ul><li>If Customs: first crate is Gold, Customs: second crate can only be Gold.</li><li>If Customs: first crate is Silver, Customs: second crate can only be Copper.</li><li>If Customs: first crate is Copper, Customs: second crate can only be Silver.</li></ul>
+</div>
+<div class="rec">
+<h3>Customs yard — Customs ledger, page two</h3>
+<p class="flavour">The second customs page lists the only metal pairings possible for the second and third crates.</p>
+<table><caption>Possible combinations</caption><tr><th>Customs: second crate</th><th>Customs: third crate</th></tr>
+<tr><td>Gold</td><td>Silver</td></tr>
+<tr><td>Silver</td><td>Gold</td></tr>
+<tr><td>Copper</td><td>Copper</td></tr>
+</table><ul><li>If Customs: second crate is Gold, Customs: third crate can only be Silver.</li><li>If Customs: second crate is Silver, Customs: third crate can only be Gold.</li><li>If Customs: second crate is Copper, Customs: third crate can only be Copper.</li></ul>
+</div>
+<div class="rec">
+<h3>Porters&#x27; bench — Porter&#x27;s receipt</h3>
+<p class="flavour">The porter’s receipt connects the third mint chest with the first customs crate. It lists the permitted pairs of metals recorded for those two containers.</p>
+<table><caption>Possible combinations</caption><tr><th>Mint: third chest</th><th>Customs: first crate</th></tr>
+<tr><td>Gold</td><td>Copper</td></tr>
+<tr><td>Silver</td><td>Silver</td></tr>
+<tr><td>Silver</td><td>Copper</td></tr>
+<tr><td>Copper</td><td>Gold</td></tr>
+</table><ul><li>If Mint: third chest is Gold, Customs: first crate can only be Copper.</li><li>If Mint: third chest is Silver, Customs: first crate can only be Silver or Copper.</li><li>If Mint: third chest is Copper, Customs: first crate can only be Gold.</li></ul>
+</div>
+<div class="rec">
+<h3>Return window — Return slip</h3>
+<p class="flavour">The return slip compares the third customs crate with the first mint chest. It lists all permitted metal pairs for those two containers.</p>
+<table><caption>Possible combinations</caption><tr><th>Customs: third crate</th><th>Mint: first chest</th></tr>
+<tr><td>Gold</td><td>Copper</td></tr>
+<tr><td>Silver</td><td>Gold</td></tr>
+<tr><td>Copper</td><td>Silver</td></tr>
+<tr><td>Copper</td><td>Copper</td></tr>
+</table><ul><li>If Customs: third crate is Gold, Mint: first chest can only be Copper.</li><li>If Customs: third crate is Silver, Mint: first chest can only be Gold.</li><li>If Customs: third crate is Copper, Mint: first chest can only be Silver or Copper.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Mint: first chest</th><td>Gold</td><td>Silver</td><td>Copper</td></tr>
+<tr><th>Mint: second chest</th><td>Gold</td><td>Silver</td><td>Copper</td></tr>
+<tr><th>Mint: third chest</th><td>Gold</td><td>Silver</td><td>Copper</td></tr>
+<tr><th>Customs: first crate</th><td>Gold</td><td>Silver</td><td>Copper</td></tr>
+<tr><th>Customs: second crate</th><td>Gold</td><td>Silver</td><td>Copper</td></tr>
+<tr><th>Customs: third crate</th><td>Gold</td><td>Silver</td><td>Copper</td></tr>
+</table></div>
+</section>
+<h2>The Turning Hour</h2><p class="flavour">Three times of day, changing harbour rules and a cargo delivery whose details must be reconstructed.</p>
+<section class="chapter"><h2>Bonus mystery · Rules that switch: The Turning Hour</h2>
+<p>The harbour-master has to reconstruct the details of an unidentified cargo delivery. Four records survive, and the harbour’s rules depend on the time of day.</p>
+<p>Find the hour, ferry, landing steps and cargo that fit all four records together.</p>
+<p class="q"><strong>Find out:</strong> At which time did the ferry land, at which steps, and with what cargo?</p>
+<div class="rec">
+<h3>Harbour-master&#x27;s board — Mooring rule</h3>
+<p class="flavour">The rule changes with the hour. For each hour it lists which steps each ferry may moor at.</p>
+<table><caption>Possible combinations</caption><tr><th>Hour</th><th>Ferry</th><th>Landing steps</th></tr>
+<tr><td>Dawn</td><td>Red ferry</td><td>Middle steps</td></tr>
+<tr><td>Dawn</td><td>Blue ferry</td><td>Lower steps</td></tr>
+<tr><td>Dawn</td><td>Yellow ferry</td><td>Upper steps</td></tr>
+<tr><td>Noon</td><td>Red ferry</td><td>Upper steps</td></tr>
+<tr><td>Noon</td><td>Blue ferry</td><td>Lower steps</td></tr>
+<tr><td>Noon</td><td>Yellow ferry</td><td>Middle steps</td></tr>
+<tr><td>Dusk</td><td>Red ferry</td><td>Upper steps</td></tr>
+<tr><td>Dusk</td><td>Blue ferry</td><td>Middle steps</td></tr>
+<tr><td>Dusk</td><td>Yellow ferry</td><td>Lower steps</td></tr>
+</table><ul><li>For Hour = Dawn, these rows apply:</li><li>If Ferry is Red ferry, Landing steps can only be Middle steps.</li><li>If Ferry is Blue ferry, Landing steps can only be Lower steps.</li><li>If Ferry is Yellow ferry, Landing steps can only be Upper steps.</li><li>For Hour = Noon, these rows apply:</li><li>If Ferry is Red ferry, Landing steps can only be Upper steps.</li><li>If Ferry is Blue ferry, Landing steps can only be Lower steps.</li><li>If Ferry is Yellow ferry, Landing steps can only be Middle steps.</li><li>For Hour = Dusk, these rows apply:</li><li>If Ferry is Red ferry, Landing steps can only be Upper steps.</li><li>If Ferry is Blue ferry, Landing steps can only be Middle steps.</li><li>If Ferry is Yellow ferry, Landing steps can only be Lower steps.</li></ul>
+</div>
+<div class="rec">
+<h3>Porters&#x27; shelter — Unloading rule</h3>
+<p class="flavour">This rule also changes with the hour. For each hour it lists which cargo may be unloaded at each set of steps.</p>
+<table><caption>Possible combinations</caption><tr><th>Hour</th><th>Landing steps</th><th>Cargo</th></tr>
+<tr><td>Dawn</td><td>Upper steps</td><td>Cotton</td></tr>
+<tr><td>Dawn</td><td>Middle steps</td><td>Rice</td></tr>
+<tr><td>Dawn</td><td>Lower steps</td><td>Salt</td></tr>
+<tr><td>Noon</td><td>Upper steps</td><td>Salt</td></tr>
+<tr><td>Noon</td><td>Middle steps</td><td>Rice</td></tr>
+<tr><td>Noon</td><td>Lower steps</td><td>Cotton</td></tr>
+<tr><td>Dusk</td><td>Upper steps</td><td>Salt</td></tr>
+<tr><td>Dusk</td><td>Middle steps</td><td>Cotton</td></tr>
+<tr><td>Dusk</td><td>Lower steps</td><td>Rice</td></tr>
+</table><ul><li>For Hour = Dawn, these rows apply:</li><li>If Landing steps is Upper steps, Cargo can only be Cotton.</li><li>If Landing steps is Middle steps, Cargo can only be Rice.</li><li>If Landing steps is Lower steps, Cargo can only be Salt.</li><li>For Hour = Noon, these rows apply:</li><li>If Landing steps is Upper steps, Cargo can only be Salt.</li><li>If Landing steps is Middle steps, Cargo can only be Rice.</li><li>If Landing steps is Lower steps, Cargo can only be Cotton.</li><li>For Hour = Dusk, these rows apply:</li><li>If Landing steps is Upper steps, Cargo can only be Salt.</li><li>If Landing steps is Middle steps, Cargo can only be Cotton.</li><li>If Landing steps is Lower steps, Cargo can only be Rice.</li></ul>
+</div>
+<div class="rec">
+<h3>Toll booth — Toll receipt</h3>
+<p class="flavour">The toll-keeper lists the only ferry–cargo combinations that paid toll that day.</p>
+<table><caption>Possible combinations</caption><tr><th>Ferry</th><th>Cargo</th></tr>
+<tr><td>Red ferry</td><td>Cotton</td></tr>
+<tr><td>Blue ferry</td><td>Cotton</td></tr>
+<tr><td>Yellow ferry</td><td>Salt</td></tr>
+</table><ul><li>If Ferry is Red ferry, Cargo can only be Cotton.</li><li>If Ferry is Blue ferry, Cargo can only be Cotton.</li><li>If Ferry is Yellow ferry, Cargo can only be Salt.</li></ul>
+</div>
+<div class="rec">
+<h3>Lighthouse — Lamp keeper&#x27;s log</h3>
+<p class="flavour">The lamp keeper noted the only hour–ferry combinations that could have passed the lighthouse.</p>
+<table><caption>Possible combinations</caption><tr><th>Hour</th><th>Ferry</th></tr>
+<tr><td>Dawn</td><td>Red ferry</td></tr>
+<tr><td>Noon</td><td>Blue ferry</td></tr>
+<tr><td>Dusk</td><td>Yellow ferry</td></tr>
+</table><ul><li>If Hour is Dawn, Ferry can only be Red ferry.</li><li>If Hour is Noon, Ferry can only be Blue ferry.</li><li>If Hour is Dusk, Ferry can only be Yellow ferry.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Hour</th><td>Dawn</td><td>Noon</td><td>Dusk</td></tr>
+<tr><th>Ferry</th><td>Red ferry</td><td>Blue ferry</td><td>Yellow ferry</td></tr>
+<tr><th>Landing steps</th><td>Upper steps</td><td>Middle steps</td><td>Lower steps</td></tr>
+<tr><th>Cargo</th><td>Rice</td><td>Salt</td><td>Cotton</td></tr>
+</table></div>
+</section>
+<h2>Three Nights of the Fair</h2><p class="flavour">A puppet troupe performs at the village fair for three nights. New records arrive each night.</p>
+<section class="chapter"><h2>Bonus mystery · Night 1: The Opening Play</h2>
+<p>The village headman wants a record of the fair for the temple book, beginning with the very first play.</p>
+<p class="q"><strong>Find out:</strong> Which play opened the fair?</p>
+<div class="rec">
+<h3>Fairground gate — Playbill</h3>
+<p class="flavour">The playbill lists all permitted pairs of opening play and lead puppeteer.</p>
+<table><caption>Possible combinations</caption><tr><th>Opening play</th><th>Lead puppeteer</th></tr>
+<tr><td>Savitri</td><td>Shanno</td></tr>
+<tr><td>Nala and Damayanti</td><td>Ramu</td></tr>
+<tr><td>Nala and Damayanti</td><td>Kesar</td></tr>
+</table><ul><li>If Opening play is Savitri, Lead puppeteer can only be Shanno.</li><li>If Opening play is Nala and Damayanti, Lead puppeteer can only be Ramu or Kesar.</li><li>Opening play cannot be Harishchandra: no row permits it.</li></ul>
+</div>
+<div class="rec">
+<h3>Troupe cart — Troupe roster</h3>
+<p class="flavour">The roster lists which drummer could play with each lead puppeteer.</p>
+<table><caption>Possible combinations</caption><tr><th>Lead puppeteer</th><th>Drummer</th></tr>
+<tr><td>Ramu</td><td>Bansi</td></tr>
+<tr><td>Ramu</td><td>Tulsi</td></tr>
+<tr><td>Kesar</td><td>Tulsi</td></tr>
+</table><ul><li>If Lead puppeteer is Ramu, Drummer can only be Bansi or Tulsi.</li><li>Lead puppeteer cannot be Shanno: no row permits it.</li><li>If Lead puppeteer is Kesar, Drummer can only be Tulsi.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Opening play</th><td>Savitri</td><td>Nala and Damayanti</td><td>Harishchandra</td></tr>
+<tr><th>Lead puppeteer</th><td>Ramu</td><td>Shanno</td><td>Kesar</td></tr>
+<tr><th>Drummer</th><td>Bansi</td><td>Tulsi</td><td>Jaggu</td></tr>
+</table></div>
+</section>
+<section class="chapter"><h2>Bonus mystery · Night 2: The Team on Stage</h2>
+<p>On the second night the stage-keeper and the singers hand in their papers.</p>
+<p class="q"><strong>Find out:</strong> Which play, which lead puppeteer and which drummer?</p>
+<p class="note">Keep the earlier established facts for these questions: Opening play.</p>
+<p class="note">This chapter also uses the records of earlier chapters: Playbill, Troupe roster.</p>
+<div class="rec">
+<h3>Stage-keeper&#x27;s hut — Stage bookings</h3>
+<p class="flavour">Stages were booked for whole teams. Each row lists a permitted combination of lead puppeteer, drummer and stage.</p>
+<table><caption>Possible combinations</caption><tr><th>Lead puppeteer</th><th>Drummer</th><th>Stage</th></tr>
+<tr><td>Shanno</td><td>Jaggu</td><td>Well-side</td></tr>
+<tr><td>Kesar</td><td>Tulsi</td><td>Banyan square</td></tr>
+<tr><td>Kesar</td><td>Tulsi</td><td>Temple yard</td></tr>
+</table><ul><li>For Lead puppeteer = Ramu, these rows apply:</li><li>Drummer cannot be Bansi: no row permits it.</li><li>Drummer cannot be Tulsi: no row permits it.</li><li>Drummer cannot be Jaggu: no row permits it.</li><li>For Lead puppeteer = Shanno, these rows apply:</li><li>Drummer cannot be Bansi: no row permits it.</li><li>Drummer cannot be Tulsi: no row permits it.</li><li>If Drummer is Jaggu, Stage can only be Well-side.</li><li>For Lead puppeteer = Kesar, these rows apply:</li><li>Drummer cannot be Bansi: no row permits it.</li><li>If Drummer is Tulsi, Stage can only be Banyan square or Temple yard.</li><li>Drummer cannot be Jaggu: no row permits it.</li></ul>
+</div>
+<div class="rec">
+<h3>Singers&#x27; tent — Song sheet</h3>
+<p class="flavour">Each stage closes with its own songs. The sheet lists the only possible stage–song pairings.</p>
+<table><caption>Possible combinations</caption><tr><th>Stage</th><th>Closing song</th></tr>
+<tr><td>Banyan square</td><td>Lullaby</td></tr>
+<tr><td>Temple yard</td><td>Boat song</td></tr>
+<tr><td>Well-side</td><td>Harvest song</td></tr>
+</table><ul><li>If Stage is Banyan square, Closing song can only be Lullaby.</li><li>If Stage is Temple yard, Closing song can only be Boat song.</li><li>If Stage is Well-side, Closing song can only be Harvest song.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Lead puppeteer</th><td>Ramu</td><td>Shanno</td><td>Kesar</td></tr>
+<tr><th>Drummer</th><td>Bansi</td><td>Tulsi</td><td>Jaggu</td></tr>
+<tr><th>Stage</th><td>Banyan square</td><td>Temple yard</td><td>Well-side</td></tr>
+<tr><th>Closing song</th><td>Lullaby</td><td>Harvest song</td><td>Boat song</td></tr>
+</table></div>
+</section>
+<section class="chapter"><h2>Bonus mystery · Night 3: The Last Song</h2>
+<p>On the last night the drummer finally shares his notes.</p>
+<p class="q"><strong>Find out:</strong> Complete the fair record: play, puppeteer, drummer, stage and closing song.</p>
+<p class="note">Keep the earlier established facts for these questions: Opening play, Lead puppeteer, Drummer.</p>
+<p class="note">This chapter also uses the records of earlier chapters: Playbill, Troupe roster, Stage bookings, Song sheet.</p>
+<div class="rec">
+<h3>Drummer&#x27;s corner — Drummer&#x27;s notes</h3>
+<p class="flavour">Each drummer knows only certain closing songs. The notes list the only possible drummer–song pairings.</p>
+<table><caption>Possible combinations</caption><tr><th>Drummer</th><th>Closing song</th></tr>
+<tr><td>Bansi</td><td>Lullaby</td></tr>
+<tr><td>Tulsi</td><td>Boat song</td></tr>
+<tr><td>Jaggu</td><td>Harvest song</td></tr>
+</table><ul><li>If Drummer is Bansi, Closing song can only be Lullaby.</li><li>If Drummer is Tulsi, Closing song can only be Boat song.</li><li>If Drummer is Jaggu, Closing song can only be Harvest song.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>Stage</th><td>Banyan square</td><td>Temple yard</td><td>Well-side</td></tr>
+<tr><th>Closing song</th><td>Lullaby</td><td>Harvest song</td><td>Boat song</td></tr>
+</table></div>
+</section>
+<h2>The Weaver&#x27;s Decoys</h2><p class="flavour">Four looms, three patterns, and an apprentice who copied a few extra lines into the pattern book.</p>
+<section class="chapter"><h2>Bonus mystery · Decoys: The Weaver&#x27;s Decoys</h2>
+<p>Master weaver Rehana set up four looms for the Queen’s festival shawl. While copying the pattern book, her apprentice added some extra plausible-looking rows.</p>
+<p>A row may be locally possible without fitting the other pages. Treat every listed row as a permitted possibility for its own page; rule out a possibility only when the combined records justify doing so.</p>
+<p class="q"><strong>Find out:</strong> Which pattern is on each of the four looms?</p>
+<div class="rec">
+<h3>Pattern book, leaf 1 — First and second looms</h3>
+<p class="flavour">This page lists the permitted pairs of patterns for the first two looms, including locally possible extra rows.</p>
+<table><caption>Possible combinations</caption><tr><th>First loom</th><th>Second loom</th></tr>
+<tr><td>Paisley</td><td>Peacock</td></tr>
+<tr><td>Peacock</td><td>Paisley</td></tr>
+<tr><td>Peacock</td><td>Lotus vine</td></tr>
+<tr><td>Lotus vine</td><td>Paisley</td></tr>
+</table><ul><li>If First loom is Paisley, Second loom can only be Peacock.</li><li>If First loom is Peacock, Second loom can only be Paisley or Lotus vine.</li><li>If First loom is Lotus vine, Second loom can only be Paisley.</li></ul>
+</div>
+<div class="rec">
+<h3>Pattern book, leaf 2 — Second and third looms</h3>
+<p class="flavour">The possible pattern pairings for the second and third looms.</p>
+<table><caption>Possible combinations</caption><tr><th>Second loom</th><th>Third loom</th></tr>
+<tr><td>Paisley</td><td>Lotus vine</td></tr>
+<tr><td>Peacock</td><td>Paisley</td></tr>
+<tr><td>Peacock</td><td>Peacock</td></tr>
+<tr><td>Lotus vine</td><td>Peacock</td></tr>
+</table><ul><li>If Second loom is Paisley, Third loom can only be Lotus vine.</li><li>If Second loom is Peacock, Third loom can only be Paisley or Peacock.</li><li>If Second loom is Lotus vine, Third loom can only be Peacock.</li></ul>
+</div>
+<div class="rec">
+<h3>Pattern book, leaf 3 — Third and fourth looms</h3>
+<p class="flavour">The possible pattern pairings for the third and fourth looms.</p>
+<table><caption>Possible combinations</caption><tr><th>Third loom</th><th>Fourth loom</th></tr>
+<tr><td>Paisley</td><td>Paisley</td></tr>
+<tr><td>Paisley</td><td>Peacock</td></tr>
+<tr><td>Peacock</td><td>Peacock</td></tr>
+<tr><td>Lotus vine</td><td>Lotus vine</td></tr>
+</table><ul><li>If Third loom is Paisley, Fourth loom can only be Paisley or Peacock.</li><li>If Third loom is Peacock, Fourth loom can only be Peacock.</li><li>If Third loom is Lotus vine, Fourth loom can only be Lotus vine.</li></ul>
+</div>
+<div class="rec">
+<h3>Pattern book, leaf 4 — Fourth and first looms</h3>
+<p class="flavour">The possible pattern pairings for the fourth loom and the first.</p>
+<table><caption>Possible combinations</caption><tr><th>Fourth loom</th><th>First loom</th></tr>
+<tr><td>Paisley</td><td>Lotus vine</td></tr>
+<tr><td>Peacock</td><td>Peacock</td></tr>
+<tr><td>Lotus vine</td><td>Paisley</td></tr>
+</table><ul><li>If Fourth loom is Paisley, First loom can only be Lotus vine.</li><li>If Fourth loom is Peacock, First loom can only be Peacock.</li><li>If Fourth loom is Lotus vine, First loom can only be Paisley.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>First loom</th><td>Paisley</td><td>Peacock</td><td>Lotus vine</td></tr>
+<tr><th>Second loom</th><td>Paisley</td><td>Peacock</td><td>Lotus vine</td></tr>
+<tr><th>Third loom</th><td>Paisley</td><td>Peacock</td><td>Lotus vine</td></tr>
+<tr><th>Fourth loom</th><td>Paisley</td><td>Peacock</td><td>Lotus vine</td></tr>
+</table></div>
+</section>
+<h2>The Sealed Archive</h2><p class="flavour">Five shelves, five lists of permitted combinations, and a challenge that requires combining records.</p>
+<section class="chapter"><h2>Bonus mystery · Deep assumption: The Sealed Archive</h2>
+<p>Deep beneath the palace is a round archive room with five shelves, sealed since the time of Sarojini’s teacher. Each shelf contains manuscripts made of one material.</p>
+<p>Five lists remain. Each records possible combinations of materials for three neighbouring shelves. “Read them together,” says Sarojini. “You may need to test an assumption.”</p>
+<p class="q"><strong>Find out:</strong> What material are the manuscripts on each shelf made of?</p>
+<div class="rec">
+<h3>Index card 1 — Shelves 1–2–3</h3>
+<p class="flavour">The first list is in Sarojini’s own handwriting. It lists the only permitted combinations of manuscript materials on shelves 1, 2 and 3.</p>
+<table><caption>Possible combinations</caption><tr><th>First shelf</th><th>Second shelf</th><th>Third shelf</th></tr>
+<tr><td>Palm-leaf</td><td>Palm-leaf</td><td>Birch-bark</td></tr>
+<tr><td>Palm-leaf</td><td>Birch-bark</td><td>Palm-leaf</td></tr>
+<tr><td>Palm-leaf</td><td>Birch-bark</td><td>Birch-bark</td></tr>
+<tr><td>Birch-bark</td><td>Palm-leaf</td><td>Birch-bark</td></tr>
+<tr><td>Birch-bark</td><td>Birch-bark</td><td>Palm-leaf</td></tr>
+<tr><td>Birch-bark</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><td>Birch-bark</td><td>Paper</td><td>Paper</td></tr>
+<tr><td>Paper</td><td>Palm-leaf</td><td>Palm-leaf</td></tr>
+<tr><td>Paper</td><td>Paper</td><td>Birch-bark</td></tr>
+</table><ul><li>For First shelf = Palm-leaf, these rows apply:</li><li>If Second shelf is Palm-leaf, Third shelf can only be Birch-bark.</li><li>If Second shelf is Birch-bark, Third shelf can only be Palm-leaf or Birch-bark.</li><li>Second shelf cannot be Paper: no row permits it.</li><li>For First shelf = Birch-bark, these rows apply:</li><li>If Second shelf is Palm-leaf, Third shelf can only be Birch-bark.</li><li>If Second shelf is Birch-bark, Third shelf can only be Palm-leaf or Paper.</li><li>If Second shelf is Paper, Third shelf can only be Paper.</li><li>For First shelf = Paper, these rows apply:</li><li>If Second shelf is Palm-leaf, Third shelf can only be Palm-leaf.</li><li>Second shelf cannot be Birch-bark: no row permits it.</li><li>If Second shelf is Paper, Third shelf can only be Birch-bark.</li></ul>
+</div>
+<div class="rec">
+<h3>Index card 2 — Shelves 2–3–4</h3>
+<p class="flavour">Mice have nibbled the second list’s corner. It lists the only permitted combinations of manuscript materials on shelves 2, 3 and 4.</p>
+<table><caption>Possible combinations</caption><tr><th>Second shelf</th><th>Third shelf</th><th>Fourth shelf</th></tr>
+<tr><td>Palm-leaf</td><td>Palm-leaf</td><td>Paper</td></tr>
+<tr><td>Palm-leaf</td><td>Paper</td><td>Palm-leaf</td></tr>
+<tr><td>Palm-leaf</td><td>Paper</td><td>Birch-bark</td></tr>
+<tr><td>Palm-leaf</td><td>Paper</td><td>Paper</td></tr>
+<tr><td>Birch-bark</td><td>Palm-leaf</td><td>Paper</td></tr>
+<tr><td>Birch-bark</td><td>Birch-bark</td><td>Birch-bark</td></tr>
+<tr><td>Birch-bark</td><td>Paper</td><td>Paper</td></tr>
+<tr><td>Paper</td><td>Birch-bark</td><td>Palm-leaf</td></tr>
+<tr><td>Paper</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><td>Paper</td><td>Paper</td><td>Paper</td></tr>
+</table><ul><li>For Second shelf = Palm-leaf, these rows apply:</li><li>If Third shelf is Palm-leaf, Fourth shelf can only be Paper.</li><li>Third shelf cannot be Birch-bark: no row permits it.</li><li>If Third shelf is Paper, Fourth shelf can only be Palm-leaf, Birch-bark or Paper.</li><li>For Second shelf = Birch-bark, these rows apply:</li><li>If Third shelf is Palm-leaf, Fourth shelf can only be Paper.</li><li>If Third shelf is Birch-bark, Fourth shelf can only be Birch-bark.</li><li>If Third shelf is Paper, Fourth shelf can only be Paper.</li><li>For Second shelf = Paper, these rows apply:</li><li>Third shelf cannot be Palm-leaf: no row permits it.</li><li>If Third shelf is Birch-bark, Fourth shelf can only be Palm-leaf or Paper.</li><li>If Third shelf is Paper, Fourth shelf can only be Paper.</li></ul>
+</div>
+<div class="rec">
+<h3>Index card 3 — Shelves 3–4–5</h3>
+<p class="flavour">The third list is written in faded red ink. It lists the only permitted combinations of manuscript materials on shelves 3, 4 and 5.</p>
+<table><caption>Possible combinations</caption><tr><th>Third shelf</th><th>Fourth shelf</th><th>Fifth shelf</th></tr>
+<tr><td>Palm-leaf</td><td>Palm-leaf</td><td>Palm-leaf</td></tr>
+<tr><td>Palm-leaf</td><td>Paper</td><td>Paper</td></tr>
+<tr><td>Birch-bark</td><td>Birch-bark</td><td>Birch-bark</td></tr>
+<tr><td>Paper</td><td>Palm-leaf</td><td>Palm-leaf</td></tr>
+<tr><td>Paper</td><td>Palm-leaf</td><td>Birch-bark</td></tr>
+<tr><td>Paper</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><td>Paper</td><td>Paper</td><td>Palm-leaf</td></tr>
+<tr><td>Paper</td><td>Paper</td><td>Paper</td></tr>
+</table><ul><li>For Third shelf = Palm-leaf, these rows apply:</li><li>If Fourth shelf is Palm-leaf, Fifth shelf can only be Palm-leaf.</li><li>Fourth shelf cannot be Birch-bark: no row permits it.</li><li>If Fourth shelf is Paper, Fifth shelf can only be Paper.</li><li>For Third shelf = Birch-bark, these rows apply:</li><li>Fourth shelf cannot be Palm-leaf: no row permits it.</li><li>If Fourth shelf is Birch-bark, Fifth shelf can only be Birch-bark.</li><li>Fourth shelf cannot be Paper: no row permits it.</li><li>For Third shelf = Paper, these rows apply:</li><li>If Fourth shelf is Palm-leaf, Fifth shelf can only be Palm-leaf or Birch-bark.</li><li>If Fourth shelf is Birch-bark, Fifth shelf can only be Paper.</li><li>If Fourth shelf is Paper, Fifth shelf can only be Palm-leaf or Paper.</li></ul>
+</div>
+<div class="rec">
+<h3>Index card 4 — Shelves 4–5–1</h3>
+<p class="flavour">The shelves form a circle, so the fourth list includes the first shelf again. It lists the only permitted combinations of manuscript materials on shelves 4, 5 and 1.</p>
+<table><caption>Possible combinations</caption><tr><th>Fourth shelf</th><th>Fifth shelf</th><th>First shelf</th></tr>
+<tr><td>Palm-leaf</td><td>Palm-leaf</td><td>Palm-leaf</td></tr>
+<tr><td>Palm-leaf</td><td>Paper</td><td>Birch-bark</td></tr>
+<tr><td>Birch-bark</td><td>Palm-leaf</td><td>Birch-bark</td></tr>
+<tr><td>Birch-bark</td><td>Birch-bark</td><td>Palm-leaf</td></tr>
+<tr><td>Birch-bark</td><td>Paper</td><td>Paper</td></tr>
+<tr><td>Paper</td><td>Palm-leaf</td><td>Palm-leaf</td></tr>
+<tr><td>Paper</td><td>Birch-bark</td><td>Palm-leaf</td></tr>
+<tr><td>Paper</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><td>Paper</td><td>Paper</td><td>Palm-leaf</td></tr>
+</table><ul><li>For Fourth shelf = Palm-leaf, these rows apply:</li><li>If Fifth shelf is Palm-leaf, First shelf can only be Palm-leaf.</li><li>Fifth shelf cannot be Birch-bark: no row permits it.</li><li>If Fifth shelf is Paper, First shelf can only be Birch-bark.</li><li>For Fourth shelf = Birch-bark, these rows apply:</li><li>If Fifth shelf is Palm-leaf, First shelf can only be Birch-bark.</li><li>If Fifth shelf is Birch-bark, First shelf can only be Palm-leaf.</li><li>If Fifth shelf is Paper, First shelf can only be Paper.</li><li>For Fourth shelf = Paper, these rows apply:</li><li>If Fifth shelf is Palm-leaf, First shelf can only be Palm-leaf.</li><li>If Fifth shelf is Birch-bark, First shelf can only be Palm-leaf or Paper.</li><li>If Fifth shelf is Paper, First shelf can only be Palm-leaf.</li></ul>
+</div>
+<div class="rec">
+<h3>Index card 5 — Shelves 5–1–2</h3>
+<p class="flavour">The last list also crosses the end of the circle. It lists the only permitted combinations of manuscript materials on shelves 5, 1 and 2.</p>
+<table><caption>Possible combinations</caption><tr><th>Fifth shelf</th><th>First shelf</th><th>Second shelf</th></tr>
+<tr><td>Palm-leaf</td><td>Palm-leaf</td><td>Birch-bark</td></tr>
+<tr><td>Palm-leaf</td><td>Palm-leaf</td><td>Paper</td></tr>
+<tr><td>Palm-leaf</td><td>Paper</td><td>Palm-leaf</td></tr>
+<tr><td>Palm-leaf</td><td>Paper</td><td>Birch-bark</td></tr>
+<tr><td>Birch-bark</td><td>Palm-leaf</td><td>Birch-bark</td></tr>
+<tr><td>Birch-bark</td><td>Birch-bark</td><td>Palm-leaf</td></tr>
+<tr><td>Birch-bark</td><td>Paper</td><td>Birch-bark</td></tr>
+<tr><td>Paper</td><td>Palm-leaf</td><td>Paper</td></tr>
+<tr><td>Paper</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><td>Paper</td><td>Paper</td><td>Paper</td></tr>
+</table><ul><li>For Fifth shelf = Palm-leaf, these rows apply:</li><li>If First shelf is Palm-leaf, Second shelf can only be Birch-bark or Paper.</li><li>First shelf cannot be Birch-bark: no row permits it.</li><li>If First shelf is Paper, Second shelf can only be Palm-leaf or Birch-bark.</li><li>For Fifth shelf = Birch-bark, these rows apply:</li><li>If First shelf is Palm-leaf, Second shelf can only be Birch-bark.</li><li>If First shelf is Birch-bark, Second shelf can only be Palm-leaf.</li><li>If First shelf is Paper, Second shelf can only be Birch-bark.</li><li>For Fifth shelf = Paper, these rows apply:</li><li>If First shelf is Palm-leaf, Second shelf can only be Paper.</li><li>If First shelf is Birch-bark, Second shelf can only be Paper.</li><li>If First shelf is Paper, Second shelf can only be Paper.</li></ul>
+</div>
+<div class="rec"><h3>Notebook (cross out options as you go)</h3><table class="nb">
+<tr><th>First shelf</th><td>Palm-leaf</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><th>Second shelf</th><td>Palm-leaf</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><th>Third shelf</th><td>Palm-leaf</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><th>Fourth shelf</th><td>Palm-leaf</td><td>Birch-bark</td><td>Paper</td></tr>
+<tr><th>Fifth shelf</th><td>Palm-leaf</td><td>Birch-bark</td><td>Paper</td></tr>
+</table></div>
+</section>
+</body>
+</html>
